@@ -1,8 +1,7 @@
 
-
 public abstract class Djur {
 
-    private String namn;
+    private final String namn;
     private double vikt;
 
     private static int antalDjur = 0;
